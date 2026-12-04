@@ -1,2 +1,2 @@
 Key,LastModified,ETag,Size
-https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip,2026-12-02T04:06:55.000Z,8a4113a8eecfa3f9c635614b4ed846fc,11548614
+https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/mt_town_all.csv.zip,2026-12-03T06:35:33.000Z,1f33a748c9fb788f87fd54e28a231568,11546810
