@@ -6,7 +6,7 @@ https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_to
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref05.csv.zip,2026-12-17T09:07:59.000Z,03eb74d63ac72da91ab181aa555a451c,544235
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref06.csv.zip,2026-12-17T23:30:06.000Z,ecbce113be23e6f3ee189493a0538c77,325612
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref07.csv.zip,2026-12-17T23:08:00.000Z,6e506b4930dea48404fb598bf48800f9,1459243
-https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref08.csv.zip,2026-12-17T08:37:00.000Z,1efb393d7022e35f4a25a1443faa9a5b,84719
+https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref08.csv.zip,2026-12-24T15:40:53.000Z,b6621120ce0eaaf4cd01f96448d8150d,84760
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref09.csv.zip,2026-12-07T01:59:01.000Z,0bd981f227aad67b944faf9e8840b55d,85467
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref10.csv.zip,2026-11-28T02:39:12.000Z,b45671cd364149ee0d1f1c219d11f944,93584
 https://gov-csv-export-public.s3.ap-northeast-1.amazonaws.com/mt_town/pref/mt_town_pref11.csv.zip,2026-12-03T05:36:05.000Z,0c843228eb641808c3c585be9cfe3ed9,144696
